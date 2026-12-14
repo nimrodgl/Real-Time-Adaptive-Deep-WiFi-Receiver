@@ -1,0 +1,12 @@
+{
+  "lsig_decoder": "soft_viterbi",
+  "scope": "RF IQ capture, STF/LTF acquisition and soft L-SIG gate only; no DATA FFT/noise/channel/DATA FEC",
+  "sha256": {
+    "release\\arm\\pluto\\edge_rx_daemon": "34e1004044c838eeb207d19e0cc20cf95bdd2c01aabdea7d3bdcd6ecba4ecdc5",
+    "edge_rx\\arm\\edge_rx_daemon.c": "441d681a5cff8495e5b4c8f153faf3f22efe6f88bab83380cad9eef2b1cdeab8",
+    "edge_rx\\arm\\wifi_lsig.c": "65ef78867f81c50422aa2e00c3e891848dcdf8b664b5a93e5a97f783586d8bc5",
+    "edge_rx\\arm\\wifi_lsig.h": "efcb40a8a1d889aa9815e826959467270057f85aad747f092a8abdfbc18fdea7",
+    "edge_rx\\arm\\protocol.h": "9f4693e3b55e21508344492c885564b40e06f7d5614ef963c8492043934aad21",
+    "edge_rx\\arm\\capture_queue.h": "e20e7df0e2dfc7ba28071bbf66c77e9a19645d4c63036208ea1c989811b86894"
+  }
+}

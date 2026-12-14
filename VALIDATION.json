@@ -1,0 +1,37 @@
+{
+  "pass_": true,
+  "RF_started": false,
+  "fresh_environment": true,
+  "operating_system": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26300",
+    "architecture": "64-bit"
+  },
+  "test_scope": "New isolated installation on the existing Windows 11 host; not a reinstalled operating system",
+  "system_site_packages": false,
+  "real_installer_and_cmd_launchers": true,
+  "tested_archive_sha256": "d15989792e05ad3e040da74ce732864e54802124751aee6514e3bc8330c45986",
+  "checks": [
+    "Pinned dependency install and pip check",
+    "Numerical kernels and four-mode waveform recovery",
+    "Spawned workers and GUI construction",
+    "120 reference thresholds",
+    "Local libiio ABI and CPU topology",
+    "BER/BLER figure regeneration",
+    "20-case sweep dry run"
+  ],
+  "final_changes_after_install_test": "GUI launcher and opt-in backend startup added; launcher, clean backend policy and full offline verification checked separately after installation",
+  "limitation": "No RF rerun for this trimmed candidate. Included hardware measurements are from the unchanged receiver runtime.",
+  "gui_launcher_checks": {
+    "pass_": true,
+    "RF_started": false,
+    "gui_cmd": "run_gui.cmd",
+    "gui_check_pass": true,
+    "gui_backend_runtime_check_pass": true,
+    "sweep_cmd": "run_sweep.cmd --output 'D:\\receiver-results\\five-seed'",
+    "sweep_GUI_default": true,
+    "planned_jobs": 20,
+    "full_offline_verification_pass": true,
+    "clean_backend_process_policy_pass": true
+  }
+}

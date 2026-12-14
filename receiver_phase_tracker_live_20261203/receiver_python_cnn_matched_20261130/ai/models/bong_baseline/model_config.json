@@ -1,0 +1,319 @@
+{
+  "key": "bong_baseline",
+  "label": "Baseline [16,32] k=3 (1,850 params)",
+  "architecture_id": "bayesian_equalizer_symbol_logits_1d",
+  "live_checkpoint": "checkpoints/live.npz",
+  "architecture": {
+    "in_dim": 2,
+    "hidden_channels": [
+      16,
+      32
+    ],
+    "kernel_size": 3
+  },
+  "supported_modulations": [
+    "BPSK",
+    "QPSK",
+    "16QAM",
+    "64QAM"
+  ],
+  "modulation_profiles": {
+    "BPSK": {
+      "bits_per_symbol": 1,
+      "bong": {
+        "alpha": 0.9,
+        "r_scale": 1024.0
+      },
+      "checkpoint": "checkpoints/live_bpsk.npz"
+    },
+    "QPSK": {
+      "bits_per_symbol": 2,
+      "bong": {
+        "alpha": 0.975,
+        "r_scale": 512.0
+      },
+      "checkpoint": "checkpoints/live_qpsk.npz"
+    },
+    "16QAM": {
+      "bits_per_symbol": 4,
+      "bong": {
+        "alpha": 0.85,
+        "r_scale": 2048.0
+      },
+      "checkpoint": "checkpoints/live_16qam.npz"
+    },
+    "64QAM": {
+      "bits_per_symbol": 6,
+      "bong": {
+        "alpha": 0.85,
+        "r_scale": 2048.0
+      },
+      "checkpoint": "checkpoints/live.npz",
+      "experimental": true,
+      "checkpoint_role": "Compatibility scaffold only; not a trained 64QAM checkpoint. Runtime is analytic six-tap LTF plus four-complex-coefficient pilot waveform BONG/SGD."
+    }
+  },
+  "provenance": {
+    "dataset": {
+      "modulations_trained": [
+        2
+      ],
+      "channel_mode": "gui_overlay",
+      "snr_range_db": [
+        -1,
+        25
+      ],
+      "cfo_range": [
+        0.0,
+        0.15
+      ],
+      "multipath_factor_pct": [
+        0,
+        80
+      ],
+      "reflection_delays": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "synthetic_noise": "active-subcarrier AWGN",
+      "target_snr_oversampling_probability": {
+        "QPSK": 0.65
+      }
+    },
+    "trained_at": "2026-08-21T16:55:49.886213",
+    "source_sweep": "split_low_snr:QPSK",
+    "deployed_modulations": [
+      "BPSK",
+      "QPSK",
+      "16QAM"
+    ],
+    "experimental_deployment": {
+      "16QAM": {
+        "source_checkpoint": "artifacts/retrain_low_snr/20260822_210135/qam16/bong_16qam.npz",
+        "offline_ls_relative_gate_passed": false,
+        "purpose": "GUI hardware validation"
+      }
+    },
+    "qpsk_runtime_sweep": {
+      "applied_at": "2026-08-24T10:31:44",
+      "source_run": "runs/20260824_100753_f46f42",
+      "report": "artifacts/qpsk_bong_sweeps/qpsk_sweep_20260824_103144.json",
+      "alpha": 0.975,
+      "r_scale": 512.0,
+      "safe": true,
+      "selection": "BLER-aware causal replay at noise SNR 8.5, 7.5, 7.0, and 6.5 dB"
+    },
+    "ls_relative_gate": {
+      "passed": true,
+      "promoted_modulations": [
+        "QPSK"
+      ],
+      "low_snr_gain": 0.00022944697627315033,
+      "snr_range_db": [
+        -1,
+        25
+      ],
+      "per_modulation": {
+        "QPSK": {
+          "passed": true,
+          "low_snr_gain": 0.0008544921875,
+          "working_zone": {
+            "lower_snr_db": 10.0,
+            "upper_snr_db": 12.0,
+            "ber_min": 0.01,
+            "ber_max": 0.08,
+            "requested_snr_range_db": [
+              10.0,
+              12.0
+            ],
+            "eligible_point_count": 3
+          }
+        }
+      }
+    },
+    "per_modulation_training": {
+      "QPSK": {
+        "source_checkpoint": "artifacts/retrain_low_snr/20260821_162604/qpsk/bong_qpsk.npz",
+        "training_metadata": "artifacts/retrain_low_snr/20260821_162604/qpsk/training_meta.json",
+        "timestamp": "2026-08-21T16:28:10.887342",
+        "training_hparams": {
+          "epochs": 300,
+          "effective_phase1_epochs": 73,
+          "batch_size": 256,
+          "learning_rate": 0.0005,
+          "beta": 1.0,
+          "iq_loss_weight": 0.5,
+          "supervision": "802.11_bpsk_pilots_only",
+          "training_subcarriers": {
+            "data": 0,
+            "pilots": 4
+          },
+          "validation_subcarriers": {
+            "data": 48,
+            "pilots": 4
+          },
+          "bit_loss_weights_per_bps": {},
+          "guard_max_bucket_regression_errors_per_bps": {},
+          "symmetry_loss_weight": 0.03,
+          "symmetry_decision_loss_weight": 0.06,
+          "symmetry_decision_margin": 0.5,
+          "point_symmetry_loss_weight_per_bps": {
+            "2": 0.3
+          },
+          "point_symmetry_decision_loss_weight_per_bps": {
+            "2": 0.08
+          },
+          "point_symmetry_samples": 64,
+          "bit_plane_no_regression_weight_per_bps": {},
+          "bit_plane_no_regression_margin": 0.0,
+          "bit_plane_no_regression_boundary_temperature": 1.0,
+          "bit_plane_no_regression_mean_loss_weight": 0.5,
+          "bit_plane_no_regression_plane_weights_per_bps": {},
+          "checkpoint_symmetry_bps": [
+            2
+          ],
+          "checkpoint_symmetry_max_error": 0.05,
+          "checkpoint_symmetry_decision_max_error": 0.01,
+          "checkpoint_require_nonregressing_bit_planes": false,
+          "symbol_loss_weight_per_bps": {},
+          "symbol_loss_temperature": 0.25,
+          "outer_boundary_margin": 0.25,
+          "inner_boundary_margin": 0.25,
+          "inner_boundary_weight_per_bps": {},
+          "constellation_point_weight_per_bps": {},
+          "constellation_worst_point_weight": 0.5,
+          "constellation_smoothmax_temperature": 0.005,
+          "radial_loss_weight_per_bps": {},
+          "corner_loss_weight_per_bps": {},
+          "ls_preservation_weight_per_bps": {},
+          "ls_no_regression_weight_per_bps": {},
+          "ls_reliability_margin": 0.1,
+          "ls_no_regression_margin": 0.0,
+          "symmetry_transforms_per_batch": 3,
+          "constellation_only_bps": [],
+          "use_modulation_adapters": true,
+          "freeze_backbone": true,
+          "trainable_adapter_bps": [
+            2
+          ],
+          "adapter_grid_search": false,
+          "adapter_grid_results": {},
+          "fixed_adapter_gains": {
+            "2": [
+              0.0,
+              0.0
+            ]
+          },
+          "checkpoint_metric": "val_worst_bit_plane_ls_relative_delta",
+          "configured_checkpoint_metric": "val_ber",
+          "seed": 145,
+          "symmetry_augmentation": true
+        },
+        "dataset_provenance": {
+          "num_frames": 13640,
+          "modulations_trained": [
+            2
+          ],
+          "training_symbol_counts_per_point": {
+            "2": [
+              112700,
+              112453,
+              112632,
+              112455
+            ]
+          },
+          "validation_splits": {
+            "2": {
+              "strategy": "held_out_packets_stratified_by_snr_scenario",
+              "train_packets": 469,
+              "validation_packets": 97,
+              "test_packets": 116,
+              "train_frames": 9380,
+              "validation_frames": 1940,
+              "test_frames": 2320,
+              "packet_strata": {
+                "snr_16_18:cfo": 2,
+                "snr_16_18:clean": 7,
+                "snr_16_18:mp_tau2": 6,
+                "snr_16_18:mp_tau4": 3,
+                "snr_16_18:mp_tau6": 10,
+                "snr_16_18:mp_tau8": 2,
+                "snr_16_18:severe_tau8": 1,
+                "snr_19_21:clean": 1,
+                "snr_19_21:mp_tau2": 1,
+                "snr_19_21:mp_tau4": 2,
+                "snr_19_21:mp_tau8": 1,
+                "snr_8_15:cfo": 29,
+                "snr_8_15:clean": 77,
+                "snr_8_15:mp_tau2": 79,
+                "snr_8_15:mp_tau4": 74,
+                "snr_8_15:mp_tau6": 91,
+                "snr_8_15:mp_tau8": 55,
+                "snr_8_15:severe_tau8": 26,
+                "snr_lt_8:cfo": 2,
+                "snr_lt_8:clean": 17,
+                "snr_lt_8:mp_tau2": 53,
+                "snr_lt_8:mp_tau4": 53,
+                "snr_lt_8:mp_tau6": 42,
+                "snr_lt_8:mp_tau8": 15,
+                "snr_lt_8:severe_tau8": 33
+              }
+            }
+          }
+        },
+        "checkpoint_selection": {
+          "metric": "val_worst_bit_plane_ls_relative_delta",
+          "phase": "mu",
+          "epoch": 43,
+          "val_loss": 0.7035110259793468,
+          "val_ber": 0.06233891752577314,
+          "val_worst_point_loss": 0.08483795330850119,
+          "val_ls_ber": 0.06323560996563571,
+          "val_ls_relative_delta": -0.0008966924398625675,
+          "val_worst_mod_ls_relative_delta": -0.0006550687285223344,
+          "val_worst_bit_plane_ls_relative_delta": -0.0006550687285223344,
+          "val_per_modulation": {
+            "2": {
+              "ber": 0.06233891752577314,
+              "ls_ber": 0.06323560996563571,
+              "loss": 0.7035110259793468,
+              "bit_plane_ber": [
+                0.06283290378006873,
+                0.061844931271477666
+              ],
+              "ls_bit_plane_ber": [
+                0.06348797250859106,
+                0.06298324742268041
+              ],
+              "bit_plane_ls_relative_delta": [
+                -0.0006550687285223344,
+                -0.001138316151202745
+              ],
+              "worst_bit_plane_ber": 0.06283290378006873,
+              "worst_bit_plane_ls_relative_delta": -0.0006550687285223344,
+              "pilot_ber": 0.035824742268041235,
+              "ls_pilot_ber": 0.03556701030927835,
+              "pilot_iq_mse": 0.18810256561360408,
+              "full_active_ber": 0.06127835051546392,
+              "full_active_ls_ber": 0.06212886597938144,
+              "full_active_ls_relative_delta": -0.0008505154639175255,
+              "validation_data_subcarriers": 48,
+              "validation_pilot_subcarriers": 4
+            }
+          },
+          "symmetry": {
+            "2": {
+              "worst_normalized_rms_error": 0.01966855302453041,
+              "worst_decision_mismatch_rate": 0.00390625
+            }
+          },
+          "symmetry_eligible": true,
+          "bit_plane_eligible": true,
+          "checkpoint_eligible": true
+        }
+      }
+    }
+  }
+}

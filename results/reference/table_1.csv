@@ -1,0 +1,5 @@
+modulation,PSDU_bytes,rate_pps,samples_per_point,completed_seeds,expected_seeds,seed_list,channel,nonlinear_EVM_pct,TX_dB,RX_dB,adaptive_real_parameters,SGD_step,decoder
+BPSK,512,6.0,100,5,5,98821;98822;98823;98824;98825,TGn-B,5,-20,30,12,0.01,common native soft Viterbi
+QPSK,512,12.0,100,5,5,98821;98822;98823;98824;98825,TGn-B,5,-20,30,12,0.01,common native soft Viterbi
+16-QAM,512,10.0,100,5,5,98821;98822;98823;98824;98825,TGn-B,5,-20,30,36,3e-05,common native soft Viterbi
+64-QAM,512,20.0,100,5,5,98821;98822;98823;98824;98825,TGn-B,5,-20,30,20,3e-05,common native soft Viterbi

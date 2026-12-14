@@ -1,0 +1,26 @@
+{
+  "signature": "5728ef81b43f8fbec705a0af4a23b8686dd894d932d871e00ff6d77ee1293bea",
+  "RF_started": false,
+  "environment": {
+    "passed": true,
+    "interpreter": "SOURCE_WORKSPACE\\receiver_python_clean\\.venv_rx\\Scripts\\python.exe",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "native_iio": {
+      "passed": true,
+      "ABI": "libiio 0.x",
+      "required_symbols": 15,
+      "radio_context_created": false
+    },
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "PyQt5": "5.15.11",
+      "pyqtgraph": "0.14.0",
+      "pyzmq": "27.3.0",
+      "paramiko": "5.1.0",
+      "psutil": "7.2.2"
+    }
+  },
+  "pass_": true
+}

@@ -1,0 +1,92 @@
+{
+  "pass_": true,
+  "receipts_checked": 200,
+  "state_resets": [],
+  "update_rejections": [
+    {
+      "packet_id": 186,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 205,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 208,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 224,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 227,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 231,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 236,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 2
+      }
+    },
+    {
+      "packet_id": 253,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 256,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 266,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 2
+      }
+    },
+    {
+      "packet_id": 274,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    },
+    {
+      "packet_id": 283,
+      "lane": "sgd",
+      "reasons": {
+        "pilot_loss_increased": 1
+      }
+    }
+  ],
+  "independently_replayed_counter_recoveries": []
+}

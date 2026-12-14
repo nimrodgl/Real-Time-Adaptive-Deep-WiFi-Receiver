@@ -1,0 +1,23 @@
+{
+  "source_release": "WiFi-Receiver-v07-Paper-Complete-20261214",
+  "source_archive_sha256": "b3005d418f000407d80ab3d5a5bbafb4347cea56fdba4050d03279c466e49707",
+  "target_repository": "https://github.com/nimrodgl/Real-Time-Adaptive-Deep-WiFi-Receiver",
+  "state": "Initial code/results release",
+  "omitted": [
+    "DEPENDENCY_INVENTORY.json",
+    "LICENSES",
+    "PUBLICATION_ASSETS.json",
+    "check_publications.py",
+    "paper",
+    "presentation",
+    "thesis",
+    "tools"
+  ],
+  "relocated": {
+    "tools/test_numba_wifi_kernels.py": "checks/test_numba_wifi_kernels.py",
+    "tools/figures_journal_v07.py": "figures.py",
+    "check_runtime.py": "checks/check_runtime.py",
+    "check_gui.py": "checks/check_gui.py"
+  },
+  "changes": "Packaging and documentation; standalone GUI launcher activates the existing campaign runtime in the backend and spawned workers; numerical algorithms and saved measurements unchanged"
+}

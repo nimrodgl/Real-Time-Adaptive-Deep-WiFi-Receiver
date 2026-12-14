@@ -1,0 +1,7 @@
+{
+  "pass_": true,
+  "policy": "causal_two_state_CPE_frequency_v1",
+  "packets": 268,
+  "DATA_symbols": 172,
+  "common_soft_Viterbi": true
+}

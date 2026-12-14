@@ -1,0 +1,9 @@
+{
+  "source_run": "20261214_215702_3b7030",
+  "source_snapshot_sha256": "ff2fc76d8bb290e42a9c7b632cc30bf11e4db3c950c5d21996f042f9da44166c",
+  "render": "Current shipped MainWindow; Windows Qt platform; saved final hardware snapshot",
+  "RF_started": false,
+  "width": 1920,
+  "height": 1080,
+  "gui_source_sha256": "814b73db527812d10244c498b0a4530ba7687e1539256fd144ec774231234755"
+}

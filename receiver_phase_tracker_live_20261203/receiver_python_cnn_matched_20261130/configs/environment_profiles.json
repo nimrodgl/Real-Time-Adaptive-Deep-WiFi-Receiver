@@ -1,0 +1,40 @@
+{
+  "reference": "IEEE 802.11-03/940r4 TGn Channel Models, SISO power-delay profiles; tables cross-checked with R&S Fading Simulation manual 1171.5231.12-09, sections 7.18.2/4/5",
+  "source_urls": [
+    "https://www.forenzawireless.com/reports/forenza_tgn_2004.pdf",
+    "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_common_library/dl_manuals/dl_user_manual/SMxAMU_Fading_Simulator_OperatingManual_en_09.pdf",
+    "https://www.mathworks.com/help/wlan/ref/wlantgnchannel-system-object.html"
+  ],
+  "profiles": {
+    "home_tgn_b": {
+      "label": "Home - TGn B SISO PDP",
+      "model": "B", "rms_delay_ns": 15, "max_delay_ns": 80, "los_first_tap_k_db": 0,
+      "scope": "Residential indoor; not a full MIMO TGn implementation",
+      "clusters": [
+        {"delays_ns": [0,10,20,30,40], "powers_db": [0,-5.4,-10.8,-16.2,-21.7]},
+        {"delays_ns": [20,30,40,50,60,70,80], "powers_db": [-3.2,-6.3,-9.4,-12.5,-15.6,-18.7,-21.8]}
+      ]
+    },
+    "office_tgn_d": {
+      "label": "Office - TGn D SISO PDP",
+      "model": "D", "rms_delay_ns": 50, "max_delay_ns": 390, "los_first_tap_k_db": 3,
+      "scope": "Typical office; fluorescent-light component disabled",
+      "clusters": [
+        {"delays_ns": [0,10,20,30,40,50,60,70,80,90,110,140,170,200,240,290], "powers_db": [0,-0.9,-1.7,-2.6,-3.5,-4.3,-5.2,-6.1,-6.9,-7.8,-9,-11.1,-13.7,-16.3,-19.3,-23.2]},
+        {"delays_ns": [110,140,170,200,240,290,340], "powers_db": [-6.6,-9.5,-12.1,-14.7,-17.4,-21.9,-25.5]},
+        {"delays_ns": [240,290,340,390], "powers_db": [-18.8,-23.2,-25.2,-26.7]}
+      ]
+    },
+    "industrial_warehouse_tgn_e": {
+      "label": "Industrial warehouse - TGn E SISO PDP",
+      "model": "E", "rms_delay_ns": 100, "max_delay_ns": 730, "los_first_tap_k_db": 6,
+      "scope": "Warehouse/large open indoor proxy only; not validated for arbitrary metal-filled production factories",
+      "clusters": [
+        {"delays_ns": [0,10,20,30,50,80,110,140,180,230,280,330,380,430,490], "powers_db": [-2.6,-3,-3.5,-3.9,-4.5,-5.6,-6.9,-8.2,-9.8,-11.7,-13.9,-16.1,-18.3,-20.5,-22.9]},
+        {"delays_ns": [50,80,110,140,180,230,280,330,380,430,490,560], "powers_db": [-1.8,-3.2,-4.5,-5.8,-7.1,-9.9,-10.3,-14.3,-14.7,-18.7,-19.9,-22.4]},
+        {"delays_ns": [180,230,280,330,380,430,490], "powers_db": [-7.9,-9.6,-14.2,-13.8,-18.6,-18.1,-22.8]},
+        {"delays_ns": [490,560,640,730], "powers_db": [-20.6,-20.5,-20.7,-24.6]}
+      ]
+    }
+  }
+}

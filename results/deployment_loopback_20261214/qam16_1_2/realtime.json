@@ -1,0 +1,79 @@
+{
+  "pass_5hz": null,
+  "pass_requested_rate": true,
+  "requested_pps": 10.0,
+  "observed_processing_pps": 9.999774005106776,
+  "observation_s": 33.500757100002375,
+  "frontend_ms": {
+    "n": 336,
+    "mean": 19.264203868737066,
+    "p95": 21.339474988053553
+  },
+  "queue_ms": {
+    "n": 336,
+    "mean": 4.618309523807728,
+    "p95": 5.274899987853132
+  },
+  "queue_age_slope_ms_per_s": 0.010482241228741898,
+  "queue_depth_max": 0,
+  "branch_ingest_to_FEC_ms": {
+    "LS": {
+      "n": 289,
+      "mean": 41.02323706999782,
+      "p95": 45.16716003417968
+    },
+    "SGD": {
+      "n": 289,
+      "mean": 77.49197062324075,
+      "p95": 82.16824531555174
+    },
+    "BONG": {
+      "n": 289,
+      "mean": 81.09555277444912,
+      "p95": 85.9304428100586
+    }
+  },
+  "conservative_queue_frontend_branch_ms": {
+    "n": 289,
+    "mean": 85.74343881220155,
+    "p95": 90.73520128149538
+  },
+  "period_budget_ms": 100.0,
+  "transport_and_RF_ledger_valid": true,
+  "native_receive_pps": 9.967845689769145,
+  "native_processing_pps": 9.967846080505637,
+  "timing_scope": "Host transport queue + IQ processing-start wall clock to last branch FEC; includes channel, FFT, backend queues and FEC; excludes RF airtime and pre-host network transit.",
+  "criteria": ">=95% requested frontend and per-branch completion rate in every committed 100-packet window; time-weighted p95 backend occupancy <=2; p95 whole-pipeline conservative latency <2 periods; each stage p95 <1 period; queue p95 <1 period; pooled queue/latency slope <1ms/s; valid RF-slot/transport audit. Peaks and all deadline excursions remain diagnostics, not hard-deadline guarantees. Original single-period verdict retained separately.",
+  "pass_single_period_latency": true,
+  "admission_revision": "backend_p95_v4",
+  "pipeline_latency_budget_ms": 200.0,
+  "backend_p95_limit_packets": 2,
+  "latency_class": "soft real-time: sustained rate and p95 bounds; not a per-packet hard deadline",
+  "overlap_scope": "Backend ingest to last branch decision; independent frontend/transport excluded from concurrency count, retained in conservative latency.",
+  "measurement_windows": [
+    {
+      "valid": true,
+      "packets": 100,
+      "target_snr_db": 30.0,
+      "branch_completion_pps": {
+        "LS": 10.001506743421077,
+        "one_step_SGD": 9.999151542679337,
+        "BONG": 10.001971460005528
+      },
+      "conservative_latency_p95_ms": 91.61245822906494,
+      "latency_slope_ms_per_s": 0.13070861031911124,
+      "max_inflight_packets": 2,
+      "max_backend_inflight_packets": 1,
+      "backend_inflight_p95_time_weighted": 1,
+      "backend_time_fraction_above_two": 0.0,
+      "packets_above_two_period_latency": 0,
+      "max_conservative_latency_ms": 101.70531272888184
+    }
+  ],
+  "branch_service_p95_ms": {
+    "LS": 1.9860200118273494,
+    "SGD": 39.00507999351248,
+    "BONG": 44.34497999027369
+  },
+  "committed_window_latency_slope_ms_per_s": 0.13070861031911124
+}

@@ -1,0 +1,49 @@
+{
+  "pass_": true,
+  "policy": "residual_bong_packet_end_stage_v1",
+  "receipts_checked": 290,
+  "lanes": {
+    "bong": {
+      "packets": 290,
+      "verified": 290,
+      "ms_total": 917.2176001011394,
+      "ms_max": 6.038399995304644,
+      "settings": {
+        "online": false,
+        "em": 2,
+        "c": 0.5,
+        "symbol_phase": true,
+        "var_pool": true
+      }
+    },
+    "sgd": {
+      "packets": 290,
+      "verified": 290,
+      "ms_total": 911.9771999539807,
+      "ms_max": 4.525199998170137,
+      "settings": {
+        "online": false,
+        "em": 2,
+        "c": 0.5,
+        "symbol_phase": true,
+        "var_pool": true
+      }
+    },
+    "LS": {
+      "packets": 356,
+      "verified": 356,
+      "ms_total": 1272.9429001337849,
+      "ms_max": 11.506300012115389,
+      "pid": 20036,
+      "policy": "residual_bong_packet_end_stage_v1",
+      "stage": {
+        "online": false,
+        "em": 2,
+        "c": 0.5,
+        "symbol_phase": true,
+        "var_pool": true
+      }
+    }
+  },
+  "nonlinear_EVM_pct": 8
+}

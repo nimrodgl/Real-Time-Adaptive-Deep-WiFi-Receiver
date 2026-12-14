@@ -1,0 +1,841 @@
+{
+  "removed": [
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_ls_equalize_for_ai",
+      "original_line": 730,
+      "lines": 3
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_apply_multipath_overlay",
+      "original_line": 1140,
+      "lines": 11
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_apply_noise_overlay",
+      "original_line": 1213,
+      "lines": 20
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_apply_cfo_overlay",
+      "original_line": 1238,
+      "lines": 13
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "create_training_model",
+      "original_line": 1464,
+      "lines": 9
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_build_weight_heatmap_snapshot",
+      "original_line": 3402,
+      "lines": 119
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "adaptation_weight_heatmap",
+      "original_line": 3523,
+      "lines": 4
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "place_group",
+      "original_line": 3434,
+      "lines": 37
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "resize_block",
+      "original_line": 3474,
+      "lines": 21
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "replay_all_pending",
+      "original_line": 2708,
+      "lines": 8
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_correct_synthetic_point_snr",
+      "original_line": 6930,
+      "lines": 222
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_retake_synthetic_scan_if_jump",
+      "original_line": 7818,
+      "lines": 85
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_recover_until_decodable",
+      "original_line": 8155,
+      "lines": 41
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/cpu_placement.py",
+      "function": "choose_cpu_plan",
+      "original_line": 38,
+      "lines": 11
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/decode_ledger.py",
+      "function": "read_decode_results",
+      "original_line": 29,
+      "lines": 11
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/fec.py",
+      "function": "_scrambler_sequence",
+      "original_line": 27,
+      "lines": 1
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/modulation_interpreter.py",
+      "function": "ls_channel_estimate",
+      "original_line": 19,
+      "lines": 4
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/run_folder.py",
+      "function": "get_run_folder",
+      "original_line": 152,
+      "lines": 2
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/snapshot_payload.py",
+      "function": "compact_live_snapshot",
+      "original_line": 22,
+      "lines": 7
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/cnn_live/fast_gain.py",
+      "function": "attach_gain",
+      "original_line": 123,
+      "lines": 27
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/cnn_live/model.py",
+      "function": "initial_weights",
+      "original_line": 5,
+      "lines": 5
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/ber.py",
+      "function": "compute_snr_db",
+      "original_line": 91,
+      "lines": 40
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/codebook.py",
+      "function": "_all_pairwise_hamming_ok",
+      "original_line": 26,
+      "lines": 6
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/codebook.py",
+      "function": "payload_to_psdu_size",
+      "original_line": 105,
+      "lines": 3
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/codebook.py",
+      "function": "build_codebook_lookup",
+      "original_line": 110,
+      "lines": 24
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/tx_encode.py",
+      "function": "convolutional_encoding",
+      "original_line": 27,
+      "lines": 1
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/tx_encode.py",
+      "function": "compute_n_data_symbols",
+      "original_line": 42,
+      "lines": 1
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/python_rx/phy.py",
+      "function": "synchronize",
+      "original_line": 253,
+      "lines": 47
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/recorded/reader.py",
+      "function": "read_packet_bundles_with_metadata",
+      "original_line": 107,
+      "lines": 21
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/rx/edge_udp_protocol.py",
+      "function": "encode_datagram",
+      "original_line": 112,
+      "lines": 9
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/rx/edge_udp_protocol.py",
+      "function": "fragment_candidate",
+      "original_line": 123,
+      "lines": 43
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/evidence.py",
+      "function": "export_run_evidence",
+      "original_line": 115,
+      "lines": 122
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/paper_report.py",
+      "function": "tex_table",
+      "original_line": 12,
+      "lines": 4
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tx/launcher.py",
+      "function": "launch_tx",
+      "original_line": 93,
+      "lines": 49
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/ber_chart.py",
+      "function": "tickStrings",
+      "original_line": 76,
+      "lines": 12
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "reset_sliders",
+      "original_line": 1091,
+      "lines": 14
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/control_strip.py",
+      "function": "_model_parameter_count",
+      "original_line": 107,
+      "lines": 14
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/control_strip.py",
+      "function": "_model_option_label",
+      "original_line": 123,
+      "lines": 10
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/control_strip.py",
+      "function": "set_carrier_frequency_hz",
+      "original_line": 927,
+      "lines": 5
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/status_cards.py",
+      "function": "_make_card",
+      "original_line": 103,
+      "lines": 7
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/status_cards.py",
+      "function": "set_enabled_state",
+      "original_line": 601,
+      "lines": 4
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/config.py",
+      "function": "packet_size_frames",
+      "original_line": 302,
+      "lines": 3
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/config.py",
+      "function": "train_frames_per_packet",
+      "original_line": 307,
+      "lines": 3
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/data_io.py",
+      "function": "load_dataset",
+      "original_line": 122,
+      "lines": 126
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/data_io.py",
+      "function": "save_dataset",
+      "original_line": 250,
+      "lines": 101
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_multipath_to_frame",
+      "original_line": 296,
+      "lines": 3
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_multipath_overlay",
+      "original_line": 301,
+      "lines": 12
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_awgn_to_frame",
+      "original_line": 319,
+      "lines": 27
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_awgn_overlay",
+      "original_line": 348,
+      "lines": 19
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_target_snr_awgn_overlay",
+      "original_line": 369,
+      "lines": 37
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_cfo_to_frame",
+      "original_line": 412,
+      "lines": 22
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/gui_channel.py",
+      "function": "apply_cfo_overlay",
+      "original_line": 436,
+      "lines": 23
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/ls_baseline.py",
+      "function": "preprocess_packet_for_ai",
+      "original_line": 138,
+      "lines": 11
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/ls_baseline.py",
+      "function": "ls_equalize_symbol",
+      "original_line": 247,
+      "lines": 9
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/ls_baseline.py",
+      "function": "ls_equalize_packet",
+      "original_line": 258,
+      "lines": 38
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/model_store.py",
+      "function": "legacy_bong_hparams",
+      "original_line": 155,
+      "lines": 14
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/nonlinear_channel.py",
+      "function": "apply_ofdm_packet",
+      "original_line": 202,
+      "lines": 56
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "_woodbury_covariance_dense",
+      "original_line": 320,
+      "lines": 13
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "get_state",
+      "original_line": 334,
+      "lines": 6
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "get_state_precision_dlr",
+      "original_line": 341,
+      "lines": 5
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "pack_named_params",
+      "original_line": 1210,
+      "lines": 7
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "inference_raw",
+      "original_line": 1275,
+      "lines": 15
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "_jacobian",
+      "original_line": 349,
+      "lines": 17
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "pilot_target",
+      "original_line": 378,
+      "lines": 5
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/experiments/shared_packet_pool_20261130/shared_packet_pool.py",
+      "function": "initialize_pooled_lane",
+      "original_line": 74,
+      "lines": 4
+    },
+    {
+      "file": "experiments/residual_bong_all_20261204/gain_bong.py",
+      "function": "genie_phase",
+      "original_line": 52,
+      "lines": 3
+    },
+    {
+      "file": "experiments/residual_bong_all_20261204/gain_bong.py",
+      "function": "reencode_points",
+      "original_line": 104,
+      "lines": 16
+    },
+    {
+      "file": "experiments/residual_bong_all_20261204/gain_bong.py",
+      "function": "refit_known",
+      "original_line": 122,
+      "lines": 6
+    }
+  ],
+  "retained_function_count": 1336,
+  "long_functions": [
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_measure_ber",
+      "lines": 1129
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "process_raw_packet",
+      "lines": 918
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_perform_synthetic_noise_scan",
+      "lines": 884
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_process_ai_raw_packet",
+      "lines": 807
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "metrics_snapshot",
+      "lines": 757
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/run_scan.py",
+      "function": "main",
+      "lines": 583
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/ber_chart.py",
+      "function": "__init__",
+      "lines": 424
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "__init__",
+      "lines": 409
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_try_pair_and_prune",
+      "lines": 334
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "train_raw_packet",
+      "lines": 325
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/main_window.py",
+      "function": "_plot_constellation",
+      "lines": 315
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "update_then_equalize",
+      "lines": 297
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_write_synthetic_scan_report",
+      "lines": 292
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "__init__",
+      "lines": 276
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_ingest_ai_raw_packet_impl",
+      "lines": 271
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "__init__",
+      "lines": 266
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/timing_panel.py",
+      "function": "update_from_snapshot",
+      "lines": 230
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_perform_ber_scan",
+      "lines": 213
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/ber_chart.py",
+      "function": "update_from_snapshot",
+      "lines": 210
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/setup_radio.py",
+      "function": "__init__",
+      "lines": 204
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/checkpoint.py",
+      "function": "load_checkpoint",
+      "lines": 193
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/timing_panel.py",
+      "function": "__init__",
+      "lines": 189
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/tx_slot_finalizer.py",
+      "function": "_point",
+      "lines": 185
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/main_window.py",
+      "function": "__init__",
+      "lines": 185
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "update_from_snapshot",
+      "lines": 181
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/__main__.py",
+      "function": "_main",
+      "lines": 169
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "set_channel_overlay",
+      "lines": 166
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_tune_noise_for_target_effective_snr",
+      "lines": 164
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/main_window.py",
+      "function": "_on_snapshot_inner",
+      "lines": 162
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/setup_radio.py",
+      "function": "run_calibration",
+      "lines": 159
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "update_then_equalize",
+      "lines": 158
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/setup_radio.py",
+      "function": "full_auto_sweep",
+      "lines": 155
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "__init__",
+      "lines": 155
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/tx_slot_measurement.py",
+      "function": "measure_cyclic_tx_slots",
+      "lines": 146
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/ltf_inverse_bong.py",
+      "function": "update_then_equalize_16qam",
+      "lines": 142
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_launch_tx_rx_combined",
+      "lines": 140
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tx/launcher.py",
+      "function": "launch_txrx",
+      "lines": 140
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "update_weights",
+      "lines": 140
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_start_zmq_listener",
+      "lines": 137
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "_bong_update_step",
+      "lines": 137
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/tx_plan.py",
+      "function": "build_tx_plan",
+      "lines": 132
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_check_constellation_trigger",
+      "lines": 129
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/main_window.py",
+      "function": "_on_start",
+      "lines": 129
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/setup_radio.py",
+      "function": "setup_ota",
+      "lines": 126
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_set_channel_overlay_config",
+      "lines": 124
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/metrics/engine.py",
+      "function": "process_bundle",
+      "lines": 122
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_record_classical_from_raw",
+      "lines": 121
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_build_constellation_dict",
+      "lines": 119
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/status_cards.py",
+      "function": "update_from_snapshot",
+      "lines": 119
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_attach_waveform_channel_telemetry",
+      "lines": 117
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "show_completed_scan",
+      "lines": 114
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/scan_dashboard_process.py",
+      "function": "main",
+      "lines": 113
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/timing_panel.py",
+      "function": "_apply_responsive_layout",
+      "lines": 113
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_measure_synthetic_channel_only_baseline",
+      "lines": 112
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_listener",
+      "lines": 112
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/experiments/numpy_cpu_20261130/five_seed_report.py",
+      "function": "report",
+      "lines": 112
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "_update_constellation_heatmap",
+      "lines": 110
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/python_rx/channel.py",
+      "function": "_load_if_changed",
+      "lines": 110
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/model.py",
+      "function": "_jacobian_analytic",
+      "lines": 108
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/waveform_pilot.py",
+      "function": "update_then_equalize",
+      "lines": 107
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "accept_parallel_pilot_result",
+      "lines": 106
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "_show_live_scan_parameters",
+      "lines": 104
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "start_session",
+      "lines": 101
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/parallel_pilot.py",
+      "function": "process_packet",
+      "lines": 96
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_restart_edge_rx",
+      "lines": 95
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/recorded/validator.py",
+      "function": "validate_run_folder",
+      "lines": 95
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/experiments/numpy_cpu_20261130/optimized_parallel.py",
+      "function": "process_packet",
+      "lines": 95
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/experiments/numpy_cpu_20261130/optimizations.py",
+      "function": "install_receiver",
+      "lines": 94
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_measure_synthetic_scan_point",
+      "lines": 93
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/common/model_store.py",
+      "function": "load_model_config",
+      "lines": 92
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_synthetic_scan_performance_snapshot",
+      "lines": 90
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/calibration_dialog.py",
+      "function": "__init__",
+      "lines": 90
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/ber_chart.py",
+      "function": "_on_bler_mouse_moved",
+      "lines": 89
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/ai/online/pilot_regression_bong.py",
+      "function": "_decision_directed_update",
+      "lines": 89
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/setup_radio.py",
+      "function": "run_detection_test",
+      "lines": 88
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "stop_session",
+      "lines": 87
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_compute_warmup_calibration",
+      "lines": 86
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/python_rx/channel.py",
+      "function": "_finish_packet",
+      "lines": 86
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/ber_chart.py",
+      "function": "_update_bler_scan_plot",
+      "lines": 85
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/python_rx/channel.py",
+      "function": "_process_segment",
+      "lines": 84
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/tools/run_scan.py",
+      "function": "_open_live_dashboard",
+      "lines": 84
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/ai_bridge.py",
+      "function": "compute_classical_only",
+      "lines": 83
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/backend/controller.py",
+      "function": "_start_ai_worker",
+      "lines": 83
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/widgets/channel_panel.py",
+      "function": "refresh_ui_scale",
+      "lines": 83
+    },
+    {
+      "file": "receiver_phase_tracker_live_20261203/receiver_python_cnn_matched_20261130/gui/__main__.py",
+      "function": "main",
+      "lines": 82
+    }
+  ],
+  "method": "Conservative package-wide name, attribute and string callback reachability; Qt/Python protocol hooks retained"
+}

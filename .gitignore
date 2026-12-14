@@ -1,0 +1,8 @@
+**/__pycache__/
+**/.venv/
+**/reports/
+**/runs/
+**/logs/
+generated/
+**/configs/local_radio.json
+**/.env*

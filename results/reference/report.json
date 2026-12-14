@@ -1,0 +1,419 @@
+{
+  "status": "completed_five_seed",
+  "expected_seeds": [
+    98821,
+    98822,
+    98823,
+    98824,
+    98825
+  ],
+  "accepted_acquisitions": 20,
+  "expected_acquisitions": 20,
+  "excluded": [],
+  "table_I": [
+    {
+      "modulation": "BPSK",
+      "PSDU_bytes": 512,
+      "rate_pps": 6.0,
+      "samples_per_point": 100,
+      "completed_seeds": 5,
+      "expected_seeds": 5,
+      "seed_list": "98821;98822;98823;98824;98825",
+      "channel": "TGn-B",
+      "nonlinear_EVM_pct": 5,
+      "TX_dB": -20,
+      "RX_dB": 30,
+      "adaptive_real_parameters": 12,
+      "SGD_step": 0.01,
+      "decoder": "common native soft Viterbi"
+    },
+    {
+      "modulation": "QPSK",
+      "PSDU_bytes": 512,
+      "rate_pps": 12.0,
+      "samples_per_point": 100,
+      "completed_seeds": 5,
+      "expected_seeds": 5,
+      "seed_list": "98821;98822;98823;98824;98825",
+      "channel": "TGn-B",
+      "nonlinear_EVM_pct": 5,
+      "TX_dB": -20,
+      "RX_dB": 30,
+      "adaptive_real_parameters": 12,
+      "SGD_step": 0.01,
+      "decoder": "common native soft Viterbi"
+    },
+    {
+      "modulation": "16-QAM",
+      "PSDU_bytes": 512,
+      "rate_pps": 10.0,
+      "samples_per_point": 100,
+      "completed_seeds": 5,
+      "expected_seeds": 5,
+      "seed_list": "98821;98822;98823;98824;98825",
+      "channel": "TGn-B",
+      "nonlinear_EVM_pct": 5,
+      "TX_dB": -20,
+      "RX_dB": 30,
+      "adaptive_real_parameters": 36,
+      "SGD_step": 3e-05,
+      "decoder": "common native soft Viterbi"
+    },
+    {
+      "modulation": "64-QAM",
+      "PSDU_bytes": 512,
+      "rate_pps": 20.0,
+      "samples_per_point": 100,
+      "completed_seeds": 5,
+      "expected_seeds": 5,
+      "seed_list": "98821;98822;98823;98824;98825",
+      "channel": "TGn-B",
+      "nonlinear_EVM_pct": 5,
+      "TX_dB": -20,
+      "RX_dB": 30,
+      "adaptive_real_parameters": 20,
+      "SGD_step": 3e-05,
+      "decoder": "common native soft Viterbi"
+    }
+  ],
+  "table_II": [
+    {
+      "modulation": "BPSK",
+      "target_BLER": 0.05,
+      "BONG_gain_over_LS_dB": 0.35756321351884457,
+      "gain_over_LS_seed_SD_dB": 0.4847338679932793,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": 0.2595849311089108,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.5833759881216607,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "BPSK",
+      "target_BLER": 0.1,
+      "BONG_gain_over_LS_dB": 0.09240618165519443,
+      "gain_over_LS_seed_SD_dB": 0.09279228421107966,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": 0.16616416120747407,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.1822270933373521,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "QPSK",
+      "target_BLER": 0.05,
+      "BONG_gain_over_LS_dB": 0.18464708360312726,
+      "gain_over_LS_seed_SD_dB": 0.36256901489915316,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": 0.07442466566805592,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.14852199979899347,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "QPSK",
+      "target_BLER": 0.1,
+      "BONG_gain_over_LS_dB": 0.16558788900943994,
+      "gain_over_LS_seed_SD_dB": 0.11918769240816308,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": 0.15630103269240864,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.19330513242286237,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "16-QAM",
+      "target_BLER": 0.05,
+      "BONG_gain_over_LS_dB": 0.14401569965030775,
+      "gain_over_LS_seed_SD_dB": 0.3528889085630189,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": -0.03820485819161732,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.09383207707598754,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "16-QAM",
+      "target_BLER": 0.1,
+      "BONG_gain_over_LS_dB": -0.009354390040576277,
+      "gain_over_LS_seed_SD_dB": 0.1499047148458979,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": -0.028767946814231494,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.15187372904700552,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "64-QAM",
+      "target_BLER": 0.05,
+      "BONG_gain_over_LS_dB": null,
+      "gain_over_LS_seed_SD_dB": null,
+      "resolved_pairs_LS": 1,
+      "BONG_gain_over_CNN_SGD_dB": 3.8201024118116296,
+      "gain_over_CNN_SGD_seed_SD_dB": 1.0870306851616351,
+      "resolved_pairs_CNN_SGD": 5
+    },
+    {
+      "modulation": "64-QAM",
+      "target_BLER": 0.1,
+      "BONG_gain_over_LS_dB": 6.333407762745194,
+      "gain_over_LS_seed_SD_dB": 2.99472461825605,
+      "resolved_pairs_LS": 5,
+      "BONG_gain_over_CNN_SGD_dB": 1.5018201224947767,
+      "gain_over_CNN_SGD_seed_SD_dB": 0.5309428892331625,
+      "resolved_pairs_CNN_SGD": 5
+    }
+  ],
+  "table_III": [
+    {
+      "modulation": "BPSK",
+      "target_BLER": 0.05,
+      "LS_threshold_dB": 10.990021867887794,
+      "LS_seed_SD_dB": 0.43797419969640733,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 10.892043585477861,
+      "SGD_seed_SD_dB": 0.6076128872795858,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 10.63245865436895,
+      "BONG_seed_SD_dB": 0.8245760538524177,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "BPSK",
+      "target_BLER": 0.1,
+      "LS_threshold_dB": 8.46748759639453,
+      "LS_seed_SD_dB": 0.5560671942951975,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 8.541245575946812,
+      "SGD_seed_SD_dB": 0.5335564039319157,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 8.375081414739338,
+      "BONG_seed_SD_dB": 0.5889293698808987,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "QPSK",
+      "target_BLER": 0.05,
+      "LS_threshold_dB": 13.469826278062303,
+      "LS_seed_SD_dB": 0.8086471509538664,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 13.359603860127232,
+      "SGD_seed_SD_dB": 0.7099674839195654,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 13.285179194459175,
+      "BONG_seed_SD_dB": 0.6643210507854057,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "QPSK",
+      "target_BLER": 0.1,
+      "LS_threshold_dB": 11.89544659965391,
+      "LS_seed_SD_dB": 0.7076351200443028,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 11.88615974333688,
+      "SGD_seed_SD_dB": 0.7130408977599482,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 11.729858710644471,
+      "BONG_seed_SD_dB": 0.6841509788476785,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "16-QAM",
+      "target_BLER": 0.05,
+      "LS_threshold_dB": 19.208557722133328,
+      "LS_seed_SD_dB": 0.9820042258969577,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 19.026337164291405,
+      "SGD_seed_SD_dB": 0.8524995227826129,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 19.06454202248302,
+      "BONG_seed_SD_dB": 0.8270696836650181,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "16-QAM",
+      "target_BLER": 0.1,
+      "LS_threshold_dB": 17.454928843780984,
+      "LS_seed_SD_dB": 0.7755291464261177,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 17.435515287007327,
+      "SGD_seed_SD_dB": 0.7878103117827103,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 17.464283233821558,
+      "BONG_seed_SD_dB": 0.9180851095155701,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "64-QAM",
+      "target_BLER": 0.05,
+      "LS_threshold_dB": null,
+      "LS_seed_SD_dB": null,
+      "LS_resolved_seeds": 1,
+      "SGD_threshold_dB": 31.92678648777568,
+      "SGD_seed_SD_dB": 1.3162295832104096,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 28.10668407596405,
+      "BONG_seed_SD_dB": 0.7476455054918819,
+      "BONG_resolved_seeds": 5
+    },
+    {
+      "modulation": "64-QAM",
+      "target_BLER": 0.1,
+      "LS_threshold_dB": 32.43423145368517,
+      "LS_seed_SD_dB": 2.8834992905461214,
+      "LS_resolved_seeds": 5,
+      "SGD_threshold_dB": 27.602643813434746,
+      "SGD_seed_SD_dB": 0.7243033471896945,
+      "SGD_resolved_seeds": 5,
+      "BONG_threshold_dB": 26.100823690939972,
+      "BONG_seed_SD_dB": 0.9352494577284037,
+      "BONG_resolved_seeds": 5
+    }
+  ],
+  "latency": [
+    {
+      "modulation": "BPSK",
+      "method": "LS-MMSE",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 30.75807182149122,
+      "seed_SD_ms": 0.6059211143437692,
+      "worst_point_p95_ms": 47.47371501289308,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "BPSK",
+      "method": "CNN-SGD",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 126.64419704416105,
+      "seed_SD_ms": 1.146087782441194,
+      "worst_point_p95_ms": 158.17605999764055,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "BPSK",
+      "method": "CNN-BONG",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 130.6650370342142,
+      "seed_SD_ms": 1.2519544640251707,
+      "worst_point_p95_ms": 168.68897986132652,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "QPSK",
+      "method": "LS-MMSE",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 24.260734047319666,
+      "seed_SD_ms": 0.42079658694865385,
+      "worst_point_p95_ms": 37.72551503498107,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "QPSK",
+      "method": "CNN-SGD",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 62.87972505301779,
+      "seed_SD_ms": 0.5922139066513562,
+      "worst_point_p95_ms": 79.35138500761241,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "QPSK",
+      "method": "CNN-BONG",
+      "working_points": 77,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 65.68521268668313,
+      "seed_SD_ms": 0.774649946447639,
+      "worst_point_p95_ms": 81.87902997015044,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "16-QAM",
+      "method": "LS-MMSE",
+      "working_points": 73,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 18.017155002558418,
+      "seed_SD_ms": 0.19750005653392338,
+      "worst_point_p95_ms": 25.727134849876165,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "16-QAM",
+      "method": "CNN-SGD",
+      "working_points": 73,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 54.26994660186686,
+      "seed_SD_ms": 0.4162311242518402,
+      "worst_point_p95_ms": 65.50813001813367,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "16-QAM",
+      "method": "CNN-BONG",
+      "working_points": 73,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 57.21735211498287,
+      "seed_SD_ms": 0.21656563647707885,
+      "worst_point_p95_ms": 69.98340002028272,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "64-QAM",
+      "method": "LS-MMSE",
+      "working_points": 53,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 24.640925471515203,
+      "seed_SD_ms": 0.5303737481851931,
+      "worst_point_p95_ms": 34.128135011997074,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "64-QAM",
+      "method": "CNN-SGD",
+      "working_points": 53,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 53.32349892186799,
+      "seed_SD_ms": 0.5737522725219687,
+      "worst_point_p95_ms": 69.63167488574982,
+      "realtime_pass": true
+    },
+    {
+      "modulation": "64-QAM",
+      "method": "CNN-BONG",
+      "working_points": 53,
+      "seeds_with_common_working_zone": 5,
+      "mean_host_ingest_to_FEC_ms": 55.3938812941597,
+      "seed_SD_ms": 0.2948245286899531,
+      "worst_point_p95_ms": 71.35874999221413,
+      "realtime_pass": true
+    }
+  ],
+  "figures": [
+    "fig6.pdf",
+    "fig7.pdf"
+  ],
+  "companions": [
+    "fig6_postfec.pdf",
+    "fig7_host.pdf"
+  ],
+  "table_policy": "Per-seed decreasing-isotonic bracket interpolation; arithmetic mean thresholds and paired gains only if all five resolve; SD and resolution counts in CSV; no confidence or significance claim",
+  "figure_policy": "Thin individual seed curves and thick equal-seed arithmetic mean, interpolated only on common measured-SNR support; no extrapolation",
+  "denominators": "Figure 6: pre-Viterbi coded BER on selected packets. Figure 7: RF-opportunity BLER. Companion figures: post-FEC BER and host-arrival BLER.",
+  "zero_policy": "Exact zeros retained in CSV; display floors only",
+  "working_zone": [
+    0,
+    0.1
+  ],
+  "targets": [
+    0.05,
+    0.1
+  ],
+  "paper_modified": false,
+  "CPE_tracker": "causal_two_state_CPE_frequency_v1",
+  "primary_target_BLER": 0.1,
+  "phase_verified_acquisitions": 20,
+  "rates": {
+    "qam64_2_3": 20.0,
+    "qam16_1_2": 10.0,
+    "qpsk_1_2": 12.0,
+    "bpsk_1_2": 6.0
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "pass_": true,
+  "RF_started": true,
+  "scope": "Current physical cable loopback; fresh isolated installation; one 100-packet high-SNR point per mode; not the full five-seed sweep",
+  "seed": 98821,
+  "frequency_mhz": 2412,
+  "nonlinear_EVM_pct": 8,
+  "cases": [
+    {
+      "mode": "bpsk_1_2",
+      "requested_pps": 6.0,
+      "observed_pps": 6.0003981587607065,
+      "scored_RF_slots": 100,
+      "CRC_valid": {
+        "LS": 100,
+        "SGD": 100,
+        "BONG": 100
+      },
+      "rate_audit_pass": true,
+      "transport": {
+        "arm_refill_errors": 0,
+        "arm_overruns": 0,
+        "arm_udp_errors": 0,
+        "crc_errors": 0,
+        "fragment_offset_errors": 0,
+        "assembly_timeouts": 0,
+        "missing_fragments": 0,
+        "candidate_sequence_gaps": 0,
+        "queue_drops": 0,
+        "received_discards_delta": 0,
+        "received_errors_delta": 0,
+        "no_transport_loss_observed": true
+      },
+      "shutdown_confirmed": true,
+      "queue_p95_ms": 18.26216499321162,
+      "pipeline_p95_ms": 218.01397626986727,
+      "source_run": "20261214_215250_f50073"
+    },
+    {
+      "mode": "qpsk_1_2",
+      "requested_pps": 12.0,
+      "observed_pps": 12.001732135068234,
+      "scored_RF_slots": 100,
+      "CRC_valid": {
+        "LS": 100,
+        "SGD": 100,
+        "BONG": 100
+      },
+      "rate_audit_pass": true,
+      "transport": {
+        "arm_refill_errors": 0,
+        "arm_overruns": 0,
+        "arm_udp_errors": 0,
+        "crc_errors": 0,
+        "fragment_offset_errors": 0,
+        "assembly_timeouts": 0,
+        "missing_fragments": 0,
+        "candidate_sequence_gaps": 0,
+        "queue_drops": 0,
+        "received_discards_delta": 0,
+        "received_errors_delta": 0,
+        "no_transport_loss_observed": true
+      },
+      "shutdown_confirmed": true,
+      "queue_p95_ms": 10.182800021721048,
+      "pipeline_p95_ms": 117.1697214449523,
+      "source_run": "20261214_215352_62a1c1"
+    },
+    {
+      "mode": "qam16_1_2",
+      "requested_pps": 10.0,
+      "observed_pps": 9.999774005106776,
+      "scored_RF_slots": 100,
+      "CRC_valid": {
+        "LS": 99,
+        "SGD": 100,
+        "BONG": 100
+      },
+      "rate_audit_pass": true,
+      "transport": {
+        "arm_refill_errors": 0,
+        "arm_overruns": 0,
+        "arm_udp_errors": 0,
+        "crc_errors": 0,
+        "fragment_offset_errors": 0,
+        "assembly_timeouts": 0,
+        "missing_fragments": 0,
+        "candidate_sequence_gaps": 0,
+        "queue_drops": 0,
+        "received_discards_delta": 0,
+        "received_errors_delta": 0,
+        "no_transport_loss_observed": true
+      },
+      "shutdown_confirmed": true,
+      "queue_p95_ms": 5.274899987853132,
+      "pipeline_p95_ms": 90.73520128149538,
+      "source_run": "20261214_215436_b4ebc4"
+    },
+    {
+      "mode": "qam64_2_3",
+      "requested_pps": 20.0,
+      "observed_pps": 20.002333361433184,
+      "scored_RF_slots": 100,
+      "CRC_valid": {
+        "LS": 99,
+        "SGD": 100,
+        "BONG": 100
+      },
+      "rate_audit_pass": true,
+      "transport": {
+        "arm_refill_errors": 0,
+        "arm_overruns": 0,
+        "arm_udp_errors": 0,
+        "crc_errors": 0,
+        "fragment_offset_errors": 0,
+        "assembly_timeouts": 0,
+        "missing_fragments": 0,
+        "candidate_sequence_gaps": 0,
+        "queue_drops": 0,
+        "received_discards_delta": 0,
+        "received_errors_delta": 0,
+        "no_transport_loss_observed": true
+      },
+      "shutdown_confirmed": true,
+      "queue_p95_ms": 3.6790249636396752,
+      "pipeline_p95_ms": 87.71215939195824,
+      "source_run": "20261214_215523_1487fd"
+    }
+  ],
+  "total_scored_RF_slots": 400,
+  "CRC_valid_totals": {
+    "LS": 398,
+    "SGD": 400,
+    "BONG": 400
+  },
+  "live_GUI": {
+    "pass_": true,
+    "mode": "qam16_1_2",
+    "snapshot_callbacks": 35,
+    "final_state": "closed",
+    "screenshot": "live_gui_16qam.png"
+  },
+  "shutdown": {
+    "active_receiver": "",
+    "TX_LO_powerdown": "1",
+    "confirmed": true
+  }
+}
